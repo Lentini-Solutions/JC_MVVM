@@ -1,4 +1,5 @@
 # JC MVVM
+<img width="1254" height="1254" alt="nene_logo" src="https://github.com/user-attachments/assets/426a4a2c-98da-46ff-89cb-1aff3070dbda" />
 
 Aplicacion Android educativa construida con Kotlin, Jetpack Compose y una arquitectura MVVM simple. El proyecto consume la API publica de Imgflip para obtener memes y mostrarlos en una grilla dentro de la pantalla principal.
 
@@ -17,10 +18,8 @@ Este proyecto esta pensado como material de practica para entender como conectar
 ## Que muestra la app
 
 La aplicacion muestra una lista de memes obtenidos desde:
+<img width="1236" height="1272" alt="ChatGPT Image 1 jun 2026, 01_17_49 a m" src="https://github.com/user-attachments/assets/6f6d099f-1591-49b6-a72e-6df72e50b2ab" />
 
-```text
-https://api.imgflip.com/get_memes
-```
 
 Cada item de la grilla presenta:
 
