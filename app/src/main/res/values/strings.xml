@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">JC MVVM</string>
+    <string name="title_app">Iniciar Sesión</string>
+    <string name="hint_email_name">Email:</string>
+    <string name="hint_password_name">Contraseña:</string>
+    <string name="hint_name_button_login">Iniciar Sesión</string>
+    <string name="error_request_code">Error: Falla en los datos de la solicitud</string>
+    <string name="error_not_auth">Error: No Autorizado</string>
+    <string name="unknown_error">Ha ocurrido un error desconocido</string>
+    <string name="hint_name_button_register">Registrar</string>
+    <string name="btn_cancel_dialog">CANCELAR</string>
+    <string name="error_title_dialog">Información del Error</string>
+    <string name="btn_confirm_dialog">OK</string>
+    <string name="title_activity_profile">ProfileActivity</string>
+    <string name="title_activity_users">UsersActivity</string>
+    <string name="users_title">Usuarios del Sistema</string>
+    <string name="users_title_window">Usuarios</string>
+    <string name="img_list_size">64dp</string>
+</resources>
